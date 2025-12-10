@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Spider Game (PS5)",
+    "price": 499,
+    "description": "Action game",
+    "image": "https://via.placeholder.com/400x300?text=Spider"
+  },
+  {
+    "id": 2,
+    "title": "Racer Pro",
+    "price": 299,
+    "description": "Racing game",
+    "image": "https://via.placeholder.com/400x300?text=Racer"
+  },
+  {
+    "id": 3,
+    "title": "Horror Night",
+    "price": 249,
+    "description": "Horror game",
+    "image": "https://via.placeholder.com/400x300?text=Horror"
+  }
+]
